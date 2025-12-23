@@ -13,14 +13,21 @@ const AboutSection = () => {
       time: "2023-2024",
       title: "Started Web Development Journey",
       description:
-        "I kickstarted my journey in web development by self-learning through YouTube tutorials, driven by curiosity and passion. To deepen my knowledge, I enrolled in a Udemy course—and today, I’ve grown into a MERN stack developer, building full-stack web applications from scratch.",
+        "I kickstarted my journey in web development by self-learning through YouTube tutorials, driven by curiosity and passion. To deepen my knowledge, I enrolled in a Udemy course on full stack development bootcamp by Angela Yu. Through this course, I’ve grown into a MERN stack developer, building full-stack web applications from scratch.",
     },
     {
-      time: "2024-Present",
+      time: "2024-2025",
       title: "Freelance MERN Stack Developer",
       description:
-        "Currently working as a freelance MERN stack developer, I'm actively seeking internship opportunities to sharpen my skills, gain real-world experience, and contribute meaningfully to innovative tech projects. I'm passionate about learning and ready to make a lasting impact in the industry.",
+        "Currently I'm freelancing as a Full stack developer and continuously exploring new technologies to enhance my skills. As a MERN stack developer, I'm actively seeking opportunities to sharpen my skills, gain real-world experience, and contribute meaningfully to innovative tech projects.",
     },
+    {
+  time: "2025–Present",
+  title: "Advancing as a Full-Stack Developer",
+  description:
+    "Building on my experience as a MERN stack developer, I am now focusing on advanced frontend and full-stack architectures using Next.js, scalable system design, and AI-integrated web applications. Alongside freelancing, I am strengthening my problem-solving skills, preparing for internships, and working on production-grade projects that combine performance, usability, and real-world impact.",
+}
+
   ];
 
   return (

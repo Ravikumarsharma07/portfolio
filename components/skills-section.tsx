@@ -75,9 +75,9 @@ const SkillsSection = () => {
                 <div className="h-2 w-2 bg-gray-500 dark:bg-emerald-600 rounded-full"></div>
                 <motion.div
                   key={skill.name}
-                  transition={{ duration: 0.6, delay: skillIndex * 0.3 }}
-                  initial={{ x: -70, opacity: 0 }}
-                  whileInView={{ x: 0, opacity: 1}}
+                  transition={{ duration: 1, delay: skillIndex * 0.2 }}
+                  initial={{ y: 30, opacity: 0 }}
+                  whileInView={{ y: 0, opacity: 1}}
                   viewport={{ once: true }}
                   className="w-max border-blue-600 shadow-[0_0_4px] hover:shadow-[0_0_5px] shadow-purple-400 rounded-xl bg-gradient-reverse"
                 >

@@ -108,7 +108,7 @@ const ProjectsSection = () => {
               </div>
               <div className="space-y-6">
                 <div>
-                  <span className="max-md:absolute top-[63%] right-2 px-3 py-1 bg-purple-500/30 text-purple-800 dark:text-purple-300 rounded-full text-sm font-medium">
+                  <span className="max-md:absolute top-[358px] right-2 px-3 py-1 bg-purple-500/30 text-purple-800 dark:text-purple-300 rounded-full text-sm font-medium">
                     {projects[featuredIndex].category}
                   </span>
                 </div>
@@ -133,7 +133,7 @@ const ProjectsSection = () => {
                 <div className="flex flex-wrap gap-3">
                   {projects[featuredIndex].tags.map((tag, tagIndex) => (
                     <motion.span
-                      initial={{ opacity: 0, x: -30 * (tagIndex + 1) }}
+                      initial={{ opacity: 0, x: -10 * (tagIndex + 1) }}
                       whileInView={{ opacity: 1, x: 0 }}
                       transition={{
                         duration: 0.6,
@@ -147,6 +147,8 @@ const ProjectsSection = () => {
                     </motion.span>
                   ))}
                 </div>
+
+                {/* buttons for live link and github links  */}
                 <motion.div 
                 initial={{ opacity: 0, y: 30 }}
                   whileInView={{ opacity: 1, y: 0 }}
