@@ -8,10 +8,7 @@ const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
   title: 'Ravi kr sharma',
-  description: 'Portfolio website',
-  icons:{
-    icon:"/profile.jpg"
-  }
+  description: 'Portfolio website'
 }
 
 export default function RootLayout({
